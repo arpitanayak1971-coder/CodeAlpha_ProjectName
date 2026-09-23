@@ -1,5 +1,5 @@
 #Hangman Game
-#codeAlpha Python Internship
+#codeAlpha Python Internship     
 import random
 
 # List of words for the game
