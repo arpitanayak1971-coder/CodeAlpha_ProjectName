@@ -3,10 +3,10 @@
 print("===================================")
 print("       SIMPLE CHATBOT")
 print("===================================")
-print("Type 'bye' anytime to end the chat.")
+print("Type 'bye' in  anytime to end the chat.")
 print()
 
-while True:
+while True:                
 
     # Taking input from the user
     user_message = input("You : ").lower()
