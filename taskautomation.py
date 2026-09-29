@@ -1,6 +1,7 @@
 # Task Automation with Python
 # Move all JPG files from one folder to another folder
 # CodeAlpha Python Internship
+import numpy as np
 import os
 import shutil
 print("======================================")
